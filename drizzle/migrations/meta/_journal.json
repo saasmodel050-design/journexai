@@ -29,6 +29,13 @@
       "when": 1793903043216,
       "tag": "0003_admin_set_user_plan",
       "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "7",
+      "when": 1796233951867,
+      "tag": "0004_tighten_feature_flags_contact_messages_access",
+      "breakpoints": true
     }
   ]
 }
