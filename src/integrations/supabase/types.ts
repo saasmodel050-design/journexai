@@ -437,6 +437,97 @@ export type Database = {
         }
         Relationships: []
       }
+      paddle_customers: {
+        Row: {
+          created_at: string
+          customer_id: string
+          email: string
+          last_event_at: string
+          paddle_created_at: string | null
+          updated_at: string
+          user_id: string | null
+        }
+        ComputedFields: never
+        Insert: {
+          created_at?: string
+          customer_id: string
+          email: string
+          last_event_at?: string
+          paddle_created_at?: string | null
+          updated_at?: string
+          user_id?: string | null
+        }
+        Update: {
+          created_at?: string
+          customer_id?: string
+          email?: string
+          last_event_at?: string
+          paddle_created_at?: string | null
+          updated_at?: string
+          user_id?: string | null
+        }
+        Relationships: []
+      }
+      paddle_subscriptions: {
+        Row: {
+          billing_interval: string | null
+          created_at: string
+          current_period_end: string | null
+          customer_id: string
+          last_event_at: string
+          paddle_created_at: string | null
+          price_id: string
+          product_id: string
+          scheduled_change_action: string | null
+          scheduled_change_at: string | null
+          status: string
+          subscription_id: string
+          updated_at: string
+          user_id: string | null
+        }
+        ComputedFields: never
+        Insert: {
+          billing_interval?: string | null
+          created_at?: string
+          current_period_end?: string | null
+          customer_id: string
+          last_event_at?: string
+          paddle_created_at?: string | null
+          price_id: string
+          product_id: string
+          scheduled_change_action?: string | null
+          scheduled_change_at?: string | null
+          status: string
+          subscription_id: string
+          updated_at?: string
+          user_id?: string | null
+        }
+        Update: {
+          billing_interval?: string | null
+          created_at?: string
+          current_period_end?: string | null
+          customer_id?: string
+          last_event_at?: string
+          paddle_created_at?: string | null
+          price_id?: string
+          product_id?: string
+          scheduled_change_action?: string | null
+          scheduled_change_at?: string | null
+          status?: string
+          subscription_id?: string
+          updated_at?: string
+          user_id?: string | null
+        }
+        Relationships: [
+          {
+            foreignKeyName: "paddle_subscriptions_customer_id_fkey"
+            columns: ["customer_id"]
+            isOneToOne: false
+            referencedRelation: "paddle_customers"
+            referencedColumns: ["customer_id"]
+          },
+        ]
+      }
       payment_wallets: {
         Row: {
           active: boolean

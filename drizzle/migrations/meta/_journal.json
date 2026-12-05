@@ -36,6 +36,13 @@
       "when": 1796233951867,
       "tag": "0004_tighten_feature_flags_contact_messages_access",
       "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "7",
+      "when": 1796475874472,
+      "tag": "0005_create_paddle_customer_subscription_mirrors",
+      "breakpoints": true
     }
   ]
 }
